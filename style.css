@@ -115,9 +115,7 @@ textarea {
   line-height: 1.15;
   margin: 0;
 }
-button,
-input {
-}
+
 button,
 select {
   text-transform: none;
@@ -154,8 +152,7 @@ legend {
   padding: 0;
   white-space: normal;
 }
-progress {
-}
+
 textarea {
   overflow: auto;
 }
@@ -169,7 +166,7 @@ textarea {
   height: auto;
 }
 [type='search'] {
-  -webkit-appearance: textfield;
+  appearance: textfield;
   outline-offset: -2px;
 }
 [type='search']::-webkit-search-cancel-button,
