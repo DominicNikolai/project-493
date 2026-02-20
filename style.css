@@ -126,7 +126,7 @@ select {
 [type='reset'],
 button,
 html [type='button'] {
-  -webkit-appearance: button;
+  appearance: button;
 }
 [type='button']::-moz-focus-inner,
 [type='reset']::-moz-focus-inner,
