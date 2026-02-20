@@ -1,8 +1,197 @@
-button,hr,input{overflow:visible}audio,canvas,progress,video{display:inline-block}progress,sub,sup{vertical-align:baseline}html{font-family:sans-serif;line-height:1.15;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}body{margin:0} menu,article,aside,details,footer,header,nav,section{display:block}h1{font-size:2em;margin:.67em 0}figcaption,figure,main{display:block}figure{margin:1em 40px}hr{box-sizing:content-box;height:0}code,kbd,pre,samp{font-family:monospace,monospace;font-size:1em}a{background-color:transparent;-webkit-text-decoration-skip:objects}a:active,a:hover{outline-width:0}abbr[title]{border-bottom:none;text-decoration:underline;text-decoration:underline dotted}b,strong{font-weight:bolder}dfn{font-style:italic}mark{background-color:#ff0;color:#000}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}audio:not([controls]){display:none;height:0}img{border-style:none}svg:not(:root){overflow:hidden}button,input,optgroup,select,textarea{font-family:sans-serif;font-size:100%;line-height:1.15;margin:0}button,input{}button,select{text-transform:none}[type=submit], [type=reset],button,html [type=button]{-webkit-appearance:button}[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=button]:-moz-focusring,[type=reset]:-moz-focusring,[type=submit]:-moz-focusring,button:-moz-focusring{outline:ButtonText dotted 1px}fieldset{border:1px solid silver;margin:0 2px;padding:.35em .625em .75em}legend{box-sizing:border-box;color:inherit;display:table;max-width:100%;padding:0;white-space:normal}progress{}textarea{overflow:auto}[type=checkbox],[type=radio]{box-sizing:border-box;padding:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-cancel-button,[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}[hidden],template{display:none}/*# sourceMappingURL=normalize.min.css.map */
+button,
+hr,
+input {
+  overflow: visible;
+}
+audio,
+canvas,
+progress,
+video {
+  display: inline-block;
+}
+progress,
+sub,
+sup {
+  vertical-align: baseline;
+}
+html {
+  font-family: sans-serif;
+  line-height: 1.15;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+}
+menu,
+article,
+aside,
+details,
+footer,
+header,
+nav,
+section {
+  display: block;
+}
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+figcaption,
+figure,
+main {
+  display: block;
+}
+figure {
+  margin: 1em 40px;
+}
+hr {
+  box-sizing: content-box;
+  height: 0;
+}
+code,
+kbd,
+pre,
+samp {
+  font-family: monospace, monospace;
+  font-size: 1em;
+}
+a {
+  background-color: transparent;
+  -webkit-text-decoration-skip: objects;
+}
+a:active,
+a:hover {
+  outline-width: 0;
+}
+abbr[title] {
+  border-bottom: none;
+  text-decoration: underline;
+  text-decoration: underline dotted;
+}
+b,
+strong {
+  font-weight: bolder;
+}
+dfn {
+  font-style: italic;
+}
+mark {
+  background-color: #ff0;
+  color: #000;
+}
+small {
+  font-size: 80%;
+}
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+}
+sub {
+  bottom: -0.25em;
+}
+sup {
+  top: -0.5em;
+}
+audio:not([controls]) {
+  display: none;
+  height: 0;
+}
+img {
+  border-style: none;
+}
+svg:not(:root) {
+  overflow: hidden;
+}
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: sans-serif;
+  font-size: 100%;
+  line-height: 1.15;
+  margin: 0;
+}
+button,
+input {
+}
+button,
+select {
+  text-transform: none;
+}
+[type='submit'],
+[type='reset'],
+button,
+html [type='button'] {
+  -webkit-appearance: button;
+}
+[type='button']::-moz-focus-inner,
+[type='reset']::-moz-focus-inner,
+[type='submit']::-moz-focus-inner,
+button::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+[type='button']:-moz-focusring,
+[type='reset']:-moz-focusring,
+[type='submit']:-moz-focusring,
+button:-moz-focusring {
+  outline: ButtonText dotted 1px;
+}
+fieldset {
+  border: 1px solid silver;
+  margin: 0 2px;
+  padding: 0.35em 0.625em 0.75em;
+}
+legend {
+  box-sizing: border-box;
+  color: inherit;
+  display: table;
+  max-width: 100%;
+  padding: 0;
+  white-space: normal;
+}
+progress {
+}
+textarea {
+  overflow: auto;
+}
+[type='checkbox'],
+[type='radio'] {
+  box-sizing: border-box;
+  padding: 0;
+}
+[type='number']::-webkit-inner-spin-button,
+[type='number']::-webkit-outer-spin-button {
+  height: auto;
+}
+[type='search'] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+[type='search']::-webkit-search-cancel-button,
+[type='search']::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+summary {
+  display: list-item;
+}
+[hidden],
+template {
+  display: none;
+} /*# sourceMappingURL=normalize.min.css.map */
 
 @font-face {
-  font-family: "SplashExtraBold";
-  src: url("https://raw.githubusercontent.com/maxi83c/Fonts/main/Splashextrabold.woff") format("woff");
+  font-family: 'SplashExtraBold';
+  src: url('https://raw.githubusercontent.com/maxi83c/Fonts/main/Splashextrabold.woff')
+    format('woff');
 }
 *,
 *::after,
@@ -11,9 +200,9 @@ button,hr,input{overflow:visible}audio,canvas,progress,video{display:inline-bloc
   outline: none;
   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
   -webkit-user-select: none;
-     -moz-user-select: none;
-      -ms-user-select: none;
-          user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
 }
 
 *:focus {
@@ -27,7 +216,10 @@ body {
   flex-direction: column;
   min-height: 100vh;
   overflow: hidden;
-  background: radial-gradient(200vw 30vh at center top, #92e8ff36 0, transparent 30%), radial-gradient(at top center, #0c2d74 10%, transparent 30%), linear-gradient(#0c2d74 20%, #060604 80%);
+  background:
+    radial-gradient(200vw 30vh at center top, #92e8ff36 0, transparent 30%),
+    radial-gradient(at top center, #0c2d74 10%, transparent 30%),
+    linear-gradient(#0c2d74 20%, #060604 80%);
 }
 
 header {
@@ -37,14 +229,18 @@ header {
   margin-top: 10px;
   margin-bottom: auto;
   letter-spacing: 3px;
-  text-shadow: 0 0 5px #fff6, 0 0 3px #0009;
+  text-shadow:
+    0 0 5px #fff6,
+    0 0 3px #0009;
   transform: translatey(200vh) scale(0);
   opacity: 0;
   z-index: 2;
   -webkit-animation: grow-and-float 10s 10s ease-out infinite;
-          animation: grow-and-float 10s 10s ease-out infinite;
+  animation: grow-and-float 10s 10s ease-out infinite;
 }
-header h1, header h2, header h3 {
+header h1,
+header h2,
+header h3 {
   margin: 0;
   padding: 0;
 }
@@ -82,12 +278,24 @@ header h3 {
 .bubbles::after {
   height: 100%;
   width: 100%;
-  content: "";
+  content: '';
   position: absolute;
   top: -100vh;
-  background: repeating-conic-gradient(at center -40vh, transparent 0 5deg, #92d6fb22 7deg, transparent 9deg 14deg), repeating-conic-gradient(at center -40vh, transparent 0 3deg, #92d6fb11 5deg, transparent 7deg 10deg);
+  background:
+    repeating-conic-gradient(
+      at center -40vh,
+      transparent 0 5deg,
+      #92d6fb22 7deg,
+      transparent 9deg 14deg
+    ),
+    repeating-conic-gradient(
+      at center -40vh,
+      transparent 0 3deg,
+      #92d6fb11 5deg,
+      transparent 7deg 10deg
+    );
   -webkit-animation: sun-light 2s linear infinite alternate;
-          animation: sun-light 2s linear infinite alternate;
+  animation: sun-light 2s linear infinite alternate;
 }
 .bubbles div {
   position: relative;
@@ -99,7 +307,7 @@ header h3 {
 .bubbles div::after {
   height: 30%;
   width: 30%;
-  content: "";
+  content: '';
   position: absolute;
   top: 15%;
   left: 20%;
@@ -110,979 +318,979 @@ header h3 {
   height: 17px;
   width: 17px;
   -webkit-animation: up-bubble 20s 2s linear infinite;
-          animation: up-bubble 20s 2s linear infinite;
+  animation: up-bubble 20s 2s linear infinite;
 }
 .bubbles div:nth-child(2) {
   height: 11px;
   width: 11px;
   -webkit-animation: up-bubble 20s 45.7s linear infinite;
-          animation: up-bubble 20s 45.7s linear infinite;
+  animation: up-bubble 20s 45.7s linear infinite;
 }
 .bubbles div:nth-child(3) {
   height: 19px;
   width: 19px;
   -webkit-animation: up-bubble 20s 23.7s linear infinite;
-          animation: up-bubble 20s 23.7s linear infinite;
+  animation: up-bubble 20s 23.7s linear infinite;
 }
 .bubbles div:nth-child(4) {
   height: 6px;
   width: 6px;
   -webkit-animation: up-bubble 20s 7.7s linear infinite;
-          animation: up-bubble 20s 7.7s linear infinite;
+  animation: up-bubble 20s 7.7s linear infinite;
 }
 .bubbles div:nth-child(5) {
   height: 19px;
   width: 19px;
   -webkit-animation: up-bubble 20s 8.2s linear infinite;
-          animation: up-bubble 20s 8.2s linear infinite;
+  animation: up-bubble 20s 8.2s linear infinite;
 }
 .bubbles div:nth-child(6) {
   height: 28px;
   width: 28px;
   -webkit-animation: up-bubble 20s 18.7s linear infinite;
-          animation: up-bubble 20s 18.7s linear infinite;
+  animation: up-bubble 20s 18.7s linear infinite;
 }
 .bubbles div:nth-child(7) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 31.9s linear infinite;
-          animation: up-bubble 20s 31.9s linear infinite;
+  animation: up-bubble 20s 31.9s linear infinite;
 }
 .bubbles div:nth-child(8) {
   height: 11px;
   width: 11px;
   -webkit-animation: up-bubble 20s 48.1s linear infinite;
-          animation: up-bubble 20s 48.1s linear infinite;
+  animation: up-bubble 20s 48.1s linear infinite;
 }
 .bubbles div:nth-child(9) {
   height: 9px;
   width: 9px;
   -webkit-animation: up-bubble 20s 2.9s linear infinite;
-          animation: up-bubble 20s 2.9s linear infinite;
+  animation: up-bubble 20s 2.9s linear infinite;
 }
 .bubbles div:nth-child(10) {
   height: 30px;
   width: 30px;
   -webkit-animation: up-bubble 20s 23.5s linear infinite;
-          animation: up-bubble 20s 23.5s linear infinite;
+  animation: up-bubble 20s 23.5s linear infinite;
 }
 .bubbles div:nth-child(11) {
   height: 9px;
   width: 9px;
   -webkit-animation: up-bubble 20s 6.7s linear infinite;
-          animation: up-bubble 20s 6.7s linear infinite;
+  animation: up-bubble 20s 6.7s linear infinite;
 }
 .bubbles div:nth-child(12) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 0.5s linear infinite;
-          animation: up-bubble 20s 0.5s linear infinite;
+  animation: up-bubble 20s 0.5s linear infinite;
 }
 .bubbles div:nth-child(13) {
   height: 17px;
   width: 17px;
   -webkit-animation: up-bubble 20s 47.2s linear infinite;
-          animation: up-bubble 20s 47.2s linear infinite;
+  animation: up-bubble 20s 47.2s linear infinite;
 }
 .bubbles div:nth-child(14) {
   height: 28px;
   width: 28px;
   -webkit-animation: up-bubble 20s 44.7s linear infinite;
-          animation: up-bubble 20s 44.7s linear infinite;
+  animation: up-bubble 20s 44.7s linear infinite;
 }
 .bubbles div:nth-child(15) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 5.2s linear infinite;
-          animation: up-bubble 20s 5.2s linear infinite;
+  animation: up-bubble 20s 5.2s linear infinite;
 }
 .bubbles div:nth-child(16) {
   height: 15px;
   width: 15px;
   -webkit-animation: up-bubble 20s 28.5s linear infinite;
-          animation: up-bubble 20s 28.5s linear infinite;
+  animation: up-bubble 20s 28.5s linear infinite;
 }
 .bubbles div:nth-child(17) {
   height: 27px;
   width: 27px;
   -webkit-animation: up-bubble 20s 28.3s linear infinite;
-          animation: up-bubble 20s 28.3s linear infinite;
+  animation: up-bubble 20s 28.3s linear infinite;
 }
 .bubbles div:nth-child(18) {
   height: 23px;
   width: 23px;
   -webkit-animation: up-bubble 20s 30.4s linear infinite;
-          animation: up-bubble 20s 30.4s linear infinite;
+  animation: up-bubble 20s 30.4s linear infinite;
 }
 .bubbles div:nth-child(19) {
   height: 27px;
   width: 27px;
   -webkit-animation: up-bubble 20s 16.5s linear infinite;
-          animation: up-bubble 20s 16.5s linear infinite;
+  animation: up-bubble 20s 16.5s linear infinite;
 }
 .bubbles div:nth-child(20) {
   height: 6px;
   width: 6px;
   -webkit-animation: up-bubble 20s 17.3s linear infinite;
-          animation: up-bubble 20s 17.3s linear infinite;
+  animation: up-bubble 20s 17.3s linear infinite;
 }
 .bubbles div:nth-child(21) {
   height: 14px;
   width: 14px;
   -webkit-animation: up-bubble 20s 5.7s linear infinite;
-          animation: up-bubble 20s 5.7s linear infinite;
+  animation: up-bubble 20s 5.7s linear infinite;
 }
 .bubbles div:nth-child(22) {
   height: 8px;
   width: 8px;
   -webkit-animation: up-bubble 20s 25.3s linear infinite;
-          animation: up-bubble 20s 25.3s linear infinite;
+  animation: up-bubble 20s 25.3s linear infinite;
 }
 .bubbles div:nth-child(23) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 26.4s linear infinite;
-          animation: up-bubble 20s 26.4s linear infinite;
+  animation: up-bubble 20s 26.4s linear infinite;
 }
 .bubbles div:nth-child(24) {
   height: 11px;
   width: 11px;
   -webkit-animation: up-bubble 20s 4.4s linear infinite;
-          animation: up-bubble 20s 4.4s linear infinite;
+  animation: up-bubble 20s 4.4s linear infinite;
 }
 .bubbles div:nth-child(25) {
   height: 15px;
   width: 15px;
   -webkit-animation: up-bubble 20s 24.7s linear infinite;
-          animation: up-bubble 20s 24.7s linear infinite;
+  animation: up-bubble 20s 24.7s linear infinite;
 }
 .bubbles div:nth-child(26) {
   height: 15px;
   width: 15px;
   -webkit-animation: up-bubble 20s 43.7s linear infinite;
-          animation: up-bubble 20s 43.7s linear infinite;
+  animation: up-bubble 20s 43.7s linear infinite;
 }
 .bubbles div:nth-child(27) {
   height: 6px;
   width: 6px;
   -webkit-animation: up-bubble 20s 31.2s linear infinite;
-          animation: up-bubble 20s 31.2s linear infinite;
+  animation: up-bubble 20s 31.2s linear infinite;
 }
 .bubbles div:nth-child(28) {
   height: 19px;
   width: 19px;
   -webkit-animation: up-bubble 20s 40.8s linear infinite;
-          animation: up-bubble 20s 40.8s linear infinite;
+  animation: up-bubble 20s 40.8s linear infinite;
 }
 .bubbles div:nth-child(29) {
   height: 30px;
   width: 30px;
   -webkit-animation: up-bubble 20s 11.3s linear infinite;
-          animation: up-bubble 20s 11.3s linear infinite;
+  animation: up-bubble 20s 11.3s linear infinite;
 }
 .bubbles div:nth-child(30) {
   height: 17px;
   width: 17px;
   -webkit-animation: up-bubble 20s 18.3s linear infinite;
-          animation: up-bubble 20s 18.3s linear infinite;
+  animation: up-bubble 20s 18.3s linear infinite;
 }
 .bubbles div:nth-child(31) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 15.1s linear infinite;
-          animation: up-bubble 20s 15.1s linear infinite;
+  animation: up-bubble 20s 15.1s linear infinite;
 }
 .bubbles div:nth-child(32) {
   height: 30px;
   width: 30px;
   -webkit-animation: up-bubble 20s 43.5s linear infinite;
-          animation: up-bubble 20s 43.5s linear infinite;
+  animation: up-bubble 20s 43.5s linear infinite;
 }
 .bubbles div:nth-child(33) {
   height: 25px;
   width: 25px;
   -webkit-animation: up-bubble 20s 27.9s linear infinite;
-          animation: up-bubble 20s 27.9s linear infinite;
+  animation: up-bubble 20s 27.9s linear infinite;
 }
 .bubbles div:nth-child(34) {
   height: 16px;
   width: 16px;
   -webkit-animation: up-bubble 20s 12.2s linear infinite;
-          animation: up-bubble 20s 12.2s linear infinite;
+  animation: up-bubble 20s 12.2s linear infinite;
 }
 .bubbles div:nth-child(35) {
   height: 7px;
   width: 7px;
   -webkit-animation: up-bubble 20s 46.5s linear infinite;
-          animation: up-bubble 20s 46.5s linear infinite;
+  animation: up-bubble 20s 46.5s linear infinite;
 }
 .bubbles div:nth-child(36) {
   height: 14px;
   width: 14px;
   -webkit-animation: up-bubble 20s 27.7s linear infinite;
-          animation: up-bubble 20s 27.7s linear infinite;
+  animation: up-bubble 20s 27.7s linear infinite;
 }
 .bubbles div:nth-child(37) {
   height: 7px;
   width: 7px;
   -webkit-animation: up-bubble 20s 29s linear infinite;
-          animation: up-bubble 20s 29s linear infinite;
+  animation: up-bubble 20s 29s linear infinite;
 }
 .bubbles div:nth-child(38) {
   height: 15px;
   width: 15px;
   -webkit-animation: up-bubble 20s 13.1s linear infinite;
-          animation: up-bubble 20s 13.1s linear infinite;
+  animation: up-bubble 20s 13.1s linear infinite;
 }
 .bubbles div:nth-child(39) {
   height: 11px;
   width: 11px;
   -webkit-animation: up-bubble 20s 15.5s linear infinite;
-          animation: up-bubble 20s 15.5s linear infinite;
+  animation: up-bubble 20s 15.5s linear infinite;
 }
 .bubbles div:nth-child(40) {
   height: 21px;
   width: 21px;
   -webkit-animation: up-bubble 20s 42.3s linear infinite;
-          animation: up-bubble 20s 42.3s linear infinite;
+  animation: up-bubble 20s 42.3s linear infinite;
 }
 .bubbles div:nth-child(41) {
   height: 11px;
   width: 11px;
   -webkit-animation: up-bubble 20s 13.2s linear infinite;
-          animation: up-bubble 20s 13.2s linear infinite;
+  animation: up-bubble 20s 13.2s linear infinite;
 }
 .bubbles div:nth-child(42) {
   height: 28px;
   width: 28px;
   -webkit-animation: up-bubble 20s 26s linear infinite;
-          animation: up-bubble 20s 26s linear infinite;
+  animation: up-bubble 20s 26s linear infinite;
 }
 .bubbles div:nth-child(43) {
   height: 25px;
   width: 25px;
   -webkit-animation: up-bubble 20s 41.6s linear infinite;
-          animation: up-bubble 20s 41.6s linear infinite;
+  animation: up-bubble 20s 41.6s linear infinite;
 }
 .bubbles div:nth-child(44) {
   height: 6px;
   width: 6px;
   -webkit-animation: up-bubble 20s 28.9s linear infinite;
-          animation: up-bubble 20s 28.9s linear infinite;
+  animation: up-bubble 20s 28.9s linear infinite;
 }
 .bubbles div:nth-child(45) {
   height: 29px;
   width: 29px;
   -webkit-animation: up-bubble 20s 8.4s linear infinite;
-          animation: up-bubble 20s 8.4s linear infinite;
+  animation: up-bubble 20s 8.4s linear infinite;
 }
 .bubbles div:nth-child(46) {
   height: 6px;
   width: 6px;
   -webkit-animation: up-bubble 20s 28.5s linear infinite;
-          animation: up-bubble 20s 28.5s linear infinite;
+  animation: up-bubble 20s 28.5s linear infinite;
 }
 .bubbles div:nth-child(47) {
   height: 10px;
   width: 10px;
   -webkit-animation: up-bubble 20s 27s linear infinite;
-          animation: up-bubble 20s 27s linear infinite;
+  animation: up-bubble 20s 27s linear infinite;
 }
 .bubbles div:nth-child(48) {
   height: 30px;
   width: 30px;
   -webkit-animation: up-bubble 20s 30.3s linear infinite;
-          animation: up-bubble 20s 30.3s linear infinite;
+  animation: up-bubble 20s 30.3s linear infinite;
 }
 .bubbles div:nth-child(49) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 2.4s linear infinite;
-          animation: up-bubble 20s 2.4s linear infinite;
+  animation: up-bubble 20s 2.4s linear infinite;
 }
 .bubbles div:nth-child(50) {
   height: 30px;
   width: 30px;
   -webkit-animation: up-bubble 20s 31.4s linear infinite;
-          animation: up-bubble 20s 31.4s linear infinite;
+  animation: up-bubble 20s 31.4s linear infinite;
 }
 .bubbles div:nth-child(51) {
   height: 14px;
   width: 14px;
   -webkit-animation: up-bubble 20s 39s linear infinite;
-          animation: up-bubble 20s 39s linear infinite;
+  animation: up-bubble 20s 39s linear infinite;
 }
 .bubbles div:nth-child(52) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 28.3s linear infinite;
-          animation: up-bubble 20s 28.3s linear infinite;
+  animation: up-bubble 20s 28.3s linear infinite;
 }
 .bubbles div:nth-child(53) {
   height: 24px;
   width: 24px;
   -webkit-animation: up-bubble 20s 15.2s linear infinite;
-          animation: up-bubble 20s 15.2s linear infinite;
+  animation: up-bubble 20s 15.2s linear infinite;
 }
 .bubbles div:nth-child(54) {
   height: 23px;
   width: 23px;
   -webkit-animation: up-bubble 20s 38.3s linear infinite;
-          animation: up-bubble 20s 38.3s linear infinite;
+  animation: up-bubble 20s 38.3s linear infinite;
 }
 .bubbles div:nth-child(55) {
   height: 29px;
   width: 29px;
   -webkit-animation: up-bubble 20s 30.7s linear infinite;
-          animation: up-bubble 20s 30.7s linear infinite;
+  animation: up-bubble 20s 30.7s linear infinite;
 }
 .bubbles div:nth-child(56) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 11s linear infinite;
-          animation: up-bubble 20s 11s linear infinite;
+  animation: up-bubble 20s 11s linear infinite;
 }
 .bubbles div:nth-child(57) {
   height: 27px;
   width: 27px;
   -webkit-animation: up-bubble 20s 42.8s linear infinite;
-          animation: up-bubble 20s 42.8s linear infinite;
+  animation: up-bubble 20s 42.8s linear infinite;
 }
 .bubbles div:nth-child(58) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 35.6s linear infinite;
-          animation: up-bubble 20s 35.6s linear infinite;
+  animation: up-bubble 20s 35.6s linear infinite;
 }
 .bubbles div:nth-child(59) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 2.7s linear infinite;
-          animation: up-bubble 20s 2.7s linear infinite;
+  animation: up-bubble 20s 2.7s linear infinite;
 }
 .bubbles div:nth-child(60) {
   height: 10px;
   width: 10px;
   -webkit-animation: up-bubble 20s 35.4s linear infinite;
-          animation: up-bubble 20s 35.4s linear infinite;
+  animation: up-bubble 20s 35.4s linear infinite;
 }
 .bubbles div:nth-child(61) {
   height: 19px;
   width: 19px;
   -webkit-animation: up-bubble 20s 27.9s linear infinite;
-          animation: up-bubble 20s 27.9s linear infinite;
+  animation: up-bubble 20s 27.9s linear infinite;
 }
 .bubbles div:nth-child(62) {
   height: 22px;
   width: 22px;
   -webkit-animation: up-bubble 20s 36.7s linear infinite;
-          animation: up-bubble 20s 36.7s linear infinite;
+  animation: up-bubble 20s 36.7s linear infinite;
 }
 .bubbles div:nth-child(63) {
   height: 8px;
   width: 8px;
   -webkit-animation: up-bubble 20s 33.7s linear infinite;
-          animation: up-bubble 20s 33.7s linear infinite;
+  animation: up-bubble 20s 33.7s linear infinite;
 }
 .bubbles div:nth-child(64) {
   height: 29px;
   width: 29px;
   -webkit-animation: up-bubble 20s 0.9s linear infinite;
-          animation: up-bubble 20s 0.9s linear infinite;
+  animation: up-bubble 20s 0.9s linear infinite;
 }
 .bubbles div:nth-child(65) {
   height: 23px;
   width: 23px;
   -webkit-animation: up-bubble 20s 22.3s linear infinite;
-          animation: up-bubble 20s 22.3s linear infinite;
+  animation: up-bubble 20s 22.3s linear infinite;
 }
 .bubbles div:nth-child(66) {
   height: 16px;
   width: 16px;
   -webkit-animation: up-bubble 20s 25.3s linear infinite;
-          animation: up-bubble 20s 25.3s linear infinite;
+  animation: up-bubble 20s 25.3s linear infinite;
 }
 .bubbles div:nth-child(67) {
   height: 9px;
   width: 9px;
   -webkit-animation: up-bubble 20s 29s linear infinite;
-          animation: up-bubble 20s 29s linear infinite;
+  animation: up-bubble 20s 29s linear infinite;
 }
 .bubbles div:nth-child(68) {
   height: 12px;
   width: 12px;
   -webkit-animation: up-bubble 20s 35.6s linear infinite;
-          animation: up-bubble 20s 35.6s linear infinite;
+  animation: up-bubble 20s 35.6s linear infinite;
 }
 .bubbles div:nth-child(69) {
   height: 14px;
   width: 14px;
   -webkit-animation: up-bubble 20s 14.3s linear infinite;
-          animation: up-bubble 20s 14.3s linear infinite;
+  animation: up-bubble 20s 14.3s linear infinite;
 }
 .bubbles div:nth-child(70) {
   height: 26px;
   width: 26px;
   -webkit-animation: up-bubble 20s 28s linear infinite;
-          animation: up-bubble 20s 28s linear infinite;
+  animation: up-bubble 20s 28s linear infinite;
 }
 .bubbles div:nth-child(71) {
   height: 22px;
   width: 22px;
   -webkit-animation: up-bubble 20s 5.1s linear infinite;
-          animation: up-bubble 20s 5.1s linear infinite;
+  animation: up-bubble 20s 5.1s linear infinite;
 }
 .bubbles div:nth-child(72) {
   height: 27px;
   width: 27px;
   -webkit-animation: up-bubble 20s 4.3s linear infinite;
-          animation: up-bubble 20s 4.3s linear infinite;
+  animation: up-bubble 20s 4.3s linear infinite;
 }
 .bubbles div:nth-child(73) {
   height: 8px;
   width: 8px;
   -webkit-animation: up-bubble 20s 33.3s linear infinite;
-          animation: up-bubble 20s 33.3s linear infinite;
+  animation: up-bubble 20s 33.3s linear infinite;
 }
 .bubbles div:nth-child(74) {
   height: 29px;
   width: 29px;
   -webkit-animation: up-bubble 20s 2.6s linear infinite;
-          animation: up-bubble 20s 2.6s linear infinite;
+  animation: up-bubble 20s 2.6s linear infinite;
 }
 .bubbles div:nth-child(75) {
   height: 25px;
   width: 25px;
   -webkit-animation: up-bubble 20s 42.6s linear infinite;
-          animation: up-bubble 20s 42.6s linear infinite;
+  animation: up-bubble 20s 42.6s linear infinite;
 }
 .bubbles div:nth-child(76) {
   height: 24px;
   width: 24px;
   -webkit-animation: up-bubble 20s 23.9s linear infinite;
-          animation: up-bubble 20s 23.9s linear infinite;
+  animation: up-bubble 20s 23.9s linear infinite;
 }
 .bubbles div:nth-child(77) {
   height: 25px;
   width: 25px;
   -webkit-animation: up-bubble 20s 22.4s linear infinite;
-          animation: up-bubble 20s 22.4s linear infinite;
+  animation: up-bubble 20s 22.4s linear infinite;
 }
 .bubbles div:nth-child(78) {
   height: 15px;
   width: 15px;
   -webkit-animation: up-bubble 20s 8.4s linear infinite;
-          animation: up-bubble 20s 8.4s linear infinite;
+  animation: up-bubble 20s 8.4s linear infinite;
 }
 .bubbles div:nth-child(79) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 47.4s linear infinite;
-          animation: up-bubble 20s 47.4s linear infinite;
+  animation: up-bubble 20s 47.4s linear infinite;
 }
 .bubbles div:nth-child(80) {
   height: 15px;
   width: 15px;
   -webkit-animation: up-bubble 20s 20.5s linear infinite;
-          animation: up-bubble 20s 20.5s linear infinite;
+  animation: up-bubble 20s 20.5s linear infinite;
 }
 .bubbles div:nth-child(81) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 26.6s linear infinite;
-          animation: up-bubble 20s 26.6s linear infinite;
+  animation: up-bubble 20s 26.6s linear infinite;
 }
 .bubbles div:nth-child(82) {
   height: 10px;
   width: 10px;
   -webkit-animation: up-bubble 20s 19.4s linear infinite;
-          animation: up-bubble 20s 19.4s linear infinite;
+  animation: up-bubble 20s 19.4s linear infinite;
 }
 .bubbles div:nth-child(83) {
   height: 9px;
   width: 9px;
   -webkit-animation: up-bubble 20s 41.5s linear infinite;
-          animation: up-bubble 20s 41.5s linear infinite;
+  animation: up-bubble 20s 41.5s linear infinite;
 }
 .bubbles div:nth-child(84) {
   height: 24px;
   width: 24px;
   -webkit-animation: up-bubble 20s 6.4s linear infinite;
-          animation: up-bubble 20s 6.4s linear infinite;
+  animation: up-bubble 20s 6.4s linear infinite;
 }
 .bubbles div:nth-child(85) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 12.5s linear infinite;
-          animation: up-bubble 20s 12.5s linear infinite;
+  animation: up-bubble 20s 12.5s linear infinite;
 }
 .bubbles div:nth-child(86) {
   height: 27px;
   width: 27px;
   -webkit-animation: up-bubble 20s 8s linear infinite;
-          animation: up-bubble 20s 8s linear infinite;
+  animation: up-bubble 20s 8s linear infinite;
 }
 .bubbles div:nth-child(87) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 30.6s linear infinite;
-          animation: up-bubble 20s 30.6s linear infinite;
+  animation: up-bubble 20s 30.6s linear infinite;
 }
 .bubbles div:nth-child(88) {
   height: 21px;
   width: 21px;
   -webkit-animation: up-bubble 20s 16.3s linear infinite;
-          animation: up-bubble 20s 16.3s linear infinite;
+  animation: up-bubble 20s 16.3s linear infinite;
 }
 .bubbles div:nth-child(89) {
   height: 19px;
   width: 19px;
   -webkit-animation: up-bubble 20s 13.7s linear infinite;
-          animation: up-bubble 20s 13.7s linear infinite;
+  animation: up-bubble 20s 13.7s linear infinite;
 }
 .bubbles div:nth-child(90) {
   height: 17px;
   width: 17px;
   -webkit-animation: up-bubble 20s 16.5s linear infinite;
-          animation: up-bubble 20s 16.5s linear infinite;
+  animation: up-bubble 20s 16.5s linear infinite;
 }
 .bubbles div:nth-child(91) {
   height: 17px;
   width: 17px;
   -webkit-animation: up-bubble 20s 20.9s linear infinite;
-          animation: up-bubble 20s 20.9s linear infinite;
+  animation: up-bubble 20s 20.9s linear infinite;
 }
 .bubbles div:nth-child(92) {
   height: 25px;
   width: 25px;
   -webkit-animation: up-bubble 20s 25.1s linear infinite;
-          animation: up-bubble 20s 25.1s linear infinite;
+  animation: up-bubble 20s 25.1s linear infinite;
 }
 .bubbles div:nth-child(93) {
   height: 15px;
   width: 15px;
   -webkit-animation: up-bubble 20s 7.4s linear infinite;
-          animation: up-bubble 20s 7.4s linear infinite;
+  animation: up-bubble 20s 7.4s linear infinite;
 }
 .bubbles div:nth-child(94) {
   height: 19px;
   width: 19px;
   -webkit-animation: up-bubble 20s 41.1s linear infinite;
-          animation: up-bubble 20s 41.1s linear infinite;
+  animation: up-bubble 20s 41.1s linear infinite;
 }
 .bubbles div:nth-child(95) {
   height: 24px;
   width: 24px;
   -webkit-animation: up-bubble 20s 20.4s linear infinite;
-          animation: up-bubble 20s 20.4s linear infinite;
+  animation: up-bubble 20s 20.4s linear infinite;
 }
 .bubbles div:nth-child(96) {
   height: 30px;
   width: 30px;
   -webkit-animation: up-bubble 20s 30.8s linear infinite;
-          animation: up-bubble 20s 30.8s linear infinite;
+  animation: up-bubble 20s 30.8s linear infinite;
 }
 .bubbles div:nth-child(97) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 22.5s linear infinite;
-          animation: up-bubble 20s 22.5s linear infinite;
+  animation: up-bubble 20s 22.5s linear infinite;
 }
 .bubbles div:nth-child(98) {
   height: 11px;
   width: 11px;
   -webkit-animation: up-bubble 20s 12s linear infinite;
-          animation: up-bubble 20s 12s linear infinite;
+  animation: up-bubble 20s 12s linear infinite;
 }
 .bubbles div:nth-child(99) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 11.8s linear infinite;
-          animation: up-bubble 20s 11.8s linear infinite;
+  animation: up-bubble 20s 11.8s linear infinite;
 }
 .bubbles div:nth-child(100) {
   height: 22px;
   width: 22px;
   -webkit-animation: up-bubble 20s 29.5s linear infinite;
-          animation: up-bubble 20s 29.5s linear infinite;
+  animation: up-bubble 20s 29.5s linear infinite;
 }
 .bubbles div:nth-child(101) {
   height: 17px;
   width: 17px;
   -webkit-animation: up-bubble 20s 0.2s linear infinite;
-          animation: up-bubble 20s 0.2s linear infinite;
+  animation: up-bubble 20s 0.2s linear infinite;
 }
 .bubbles div:nth-child(102) {
   height: 26px;
   width: 26px;
   -webkit-animation: up-bubble 20s 12.2s linear infinite;
-          animation: up-bubble 20s 12.2s linear infinite;
+  animation: up-bubble 20s 12.2s linear infinite;
 }
 .bubbles div:nth-child(103) {
   height: 9px;
   width: 9px;
   -webkit-animation: up-bubble 20s 12.7s linear infinite;
-          animation: up-bubble 20s 12.7s linear infinite;
+  animation: up-bubble 20s 12.7s linear infinite;
 }
 .bubbles div:nth-child(104) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 9.3s linear infinite;
-          animation: up-bubble 20s 9.3s linear infinite;
+  animation: up-bubble 20s 9.3s linear infinite;
 }
 .bubbles div:nth-child(105) {
   height: 26px;
   width: 26px;
   -webkit-animation: up-bubble 20s 13.4s linear infinite;
-          animation: up-bubble 20s 13.4s linear infinite;
+  animation: up-bubble 20s 13.4s linear infinite;
 }
 .bubbles div:nth-child(106) {
   height: 24px;
   width: 24px;
   -webkit-animation: up-bubble 20s 27.4s linear infinite;
-          animation: up-bubble 20s 27.4s linear infinite;
+  animation: up-bubble 20s 27.4s linear infinite;
 }
 .bubbles div:nth-child(107) {
   height: 15px;
   width: 15px;
   -webkit-animation: up-bubble 20s 43.2s linear infinite;
-          animation: up-bubble 20s 43.2s linear infinite;
+  animation: up-bubble 20s 43.2s linear infinite;
 }
 .bubbles div:nth-child(108) {
   height: 9px;
   width: 9px;
   -webkit-animation: up-bubble 20s 28s linear infinite;
-          animation: up-bubble 20s 28s linear infinite;
+  animation: up-bubble 20s 28s linear infinite;
 }
 .bubbles div:nth-child(109) {
   height: 30px;
   width: 30px;
   -webkit-animation: up-bubble 20s 9s linear infinite;
-          animation: up-bubble 20s 9s linear infinite;
+  animation: up-bubble 20s 9s linear infinite;
 }
 .bubbles div:nth-child(110) {
   height: 27px;
   width: 27px;
   -webkit-animation: up-bubble 20s 7.8s linear infinite;
-          animation: up-bubble 20s 7.8s linear infinite;
+  animation: up-bubble 20s 7.8s linear infinite;
 }
 .bubbles div:nth-child(111) {
   height: 12px;
   width: 12px;
   -webkit-animation: up-bubble 20s 6.7s linear infinite;
-          animation: up-bubble 20s 6.7s linear infinite;
+  animation: up-bubble 20s 6.7s linear infinite;
 }
 .bubbles div:nth-child(112) {
   height: 12px;
   width: 12px;
   -webkit-animation: up-bubble 20s 19.5s linear infinite;
-          animation: up-bubble 20s 19.5s linear infinite;
+  animation: up-bubble 20s 19.5s linear infinite;
 }
 .bubbles div:nth-child(113) {
   height: 19px;
   width: 19px;
   -webkit-animation: up-bubble 20s 6.3s linear infinite;
-          animation: up-bubble 20s 6.3s linear infinite;
+  animation: up-bubble 20s 6.3s linear infinite;
 }
 .bubbles div:nth-child(114) {
   height: 10px;
   width: 10px;
   -webkit-animation: up-bubble 20s 16.3s linear infinite;
-          animation: up-bubble 20s 16.3s linear infinite;
+  animation: up-bubble 20s 16.3s linear infinite;
 }
 .bubbles div:nth-child(115) {
   height: 27px;
   width: 27px;
   -webkit-animation: up-bubble 20s 1.3s linear infinite;
-          animation: up-bubble 20s 1.3s linear infinite;
+  animation: up-bubble 20s 1.3s linear infinite;
 }
 .bubbles div:nth-child(116) {
   height: 7px;
   width: 7px;
   -webkit-animation: up-bubble 20s 48.2s linear infinite;
-          animation: up-bubble 20s 48.2s linear infinite;
+  animation: up-bubble 20s 48.2s linear infinite;
 }
 .bubbles div:nth-child(117) {
   height: 21px;
   width: 21px;
   -webkit-animation: up-bubble 20s 5.1s linear infinite;
-          animation: up-bubble 20s 5.1s linear infinite;
+  animation: up-bubble 20s 5.1s linear infinite;
 }
 .bubbles div:nth-child(118) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 37.8s linear infinite;
-          animation: up-bubble 20s 37.8s linear infinite;
+  animation: up-bubble 20s 37.8s linear infinite;
 }
 .bubbles div:nth-child(119) {
   height: 21px;
   width: 21px;
   -webkit-animation: up-bubble 20s 6.2s linear infinite;
-          animation: up-bubble 20s 6.2s linear infinite;
+  animation: up-bubble 20s 6.2s linear infinite;
 }
 .bubbles div:nth-child(120) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 17.6s linear infinite;
-          animation: up-bubble 20s 17.6s linear infinite;
+  animation: up-bubble 20s 17.6s linear infinite;
 }
 .bubbles div:nth-child(121) {
   height: 9px;
   width: 9px;
   -webkit-animation: up-bubble 20s 29.5s linear infinite;
-          animation: up-bubble 20s 29.5s linear infinite;
+  animation: up-bubble 20s 29.5s linear infinite;
 }
 .bubbles div:nth-child(122) {
   height: 10px;
   width: 10px;
   -webkit-animation: up-bubble 20s 18.2s linear infinite;
-          animation: up-bubble 20s 18.2s linear infinite;
+  animation: up-bubble 20s 18.2s linear infinite;
 }
 .bubbles div:nth-child(123) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 46.7s linear infinite;
-          animation: up-bubble 20s 46.7s linear infinite;
+  animation: up-bubble 20s 46.7s linear infinite;
 }
 .bubbles div:nth-child(124) {
   height: 6px;
   width: 6px;
   -webkit-animation: up-bubble 20s 35.7s linear infinite;
-          animation: up-bubble 20s 35.7s linear infinite;
+  animation: up-bubble 20s 35.7s linear infinite;
 }
 .bubbles div:nth-child(125) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 33.9s linear infinite;
-          animation: up-bubble 20s 33.9s linear infinite;
+  animation: up-bubble 20s 33.9s linear infinite;
 }
 .bubbles div:nth-child(126) {
   height: 8px;
   width: 8px;
   -webkit-animation: up-bubble 20s 38.1s linear infinite;
-          animation: up-bubble 20s 38.1s linear infinite;
+  animation: up-bubble 20s 38.1s linear infinite;
 }
 .bubbles div:nth-child(127) {
   height: 6px;
   width: 6px;
   -webkit-animation: up-bubble 20s 8.7s linear infinite;
-          animation: up-bubble 20s 8.7s linear infinite;
+  animation: up-bubble 20s 8.7s linear infinite;
 }
 .bubbles div:nth-child(128) {
   height: 22px;
   width: 22px;
   -webkit-animation: up-bubble 20s 31.3s linear infinite;
-          animation: up-bubble 20s 31.3s linear infinite;
+  animation: up-bubble 20s 31.3s linear infinite;
 }
 .bubbles div:nth-child(129) {
   height: 10px;
   width: 10px;
   -webkit-animation: up-bubble 20s 23.4s linear infinite;
-          animation: up-bubble 20s 23.4s linear infinite;
+  animation: up-bubble 20s 23.4s linear infinite;
 }
 .bubbles div:nth-child(130) {
   height: 12px;
   width: 12px;
   -webkit-animation: up-bubble 20s 6.9s linear infinite;
-          animation: up-bubble 20s 6.9s linear infinite;
+  animation: up-bubble 20s 6.9s linear infinite;
 }
 .bubbles div:nth-child(131) {
   height: 11px;
   width: 11px;
   -webkit-animation: up-bubble 20s 21.3s linear infinite;
-          animation: up-bubble 20s 21.3s linear infinite;
+  animation: up-bubble 20s 21.3s linear infinite;
 }
 .bubbles div:nth-child(132) {
   height: 16px;
   width: 16px;
   -webkit-animation: up-bubble 20s 21.2s linear infinite;
-          animation: up-bubble 20s 21.2s linear infinite;
+  animation: up-bubble 20s 21.2s linear infinite;
 }
 .bubbles div:nth-child(133) {
   height: 18px;
   width: 18px;
   -webkit-animation: up-bubble 20s 13.9s linear infinite;
-          animation: up-bubble 20s 13.9s linear infinite;
+  animation: up-bubble 20s 13.9s linear infinite;
 }
 .bubbles div:nth-child(134) {
   height: 9px;
   width: 9px;
   -webkit-animation: up-bubble 20s 13.5s linear infinite;
-          animation: up-bubble 20s 13.5s linear infinite;
+  animation: up-bubble 20s 13.5s linear infinite;
 }
 .bubbles div:nth-child(135) {
   height: 24px;
   width: 24px;
   -webkit-animation: up-bubble 20s 3.7s linear infinite;
-          animation: up-bubble 20s 3.7s linear infinite;
+  animation: up-bubble 20s 3.7s linear infinite;
 }
 .bubbles div:nth-child(136) {
   height: 13px;
   width: 13px;
   -webkit-animation: up-bubble 20s 23.5s linear infinite;
-          animation: up-bubble 20s 23.5s linear infinite;
+  animation: up-bubble 20s 23.5s linear infinite;
 }
 .bubbles div:nth-child(137) {
   height: 30px;
   width: 30px;
   -webkit-animation: up-bubble 20s 32.6s linear infinite;
-          animation: up-bubble 20s 32.6s linear infinite;
+  animation: up-bubble 20s 32.6s linear infinite;
 }
 .bubbles div:nth-child(138) {
   height: 14px;
   width: 14px;
   -webkit-animation: up-bubble 20s 10.3s linear infinite;
-          animation: up-bubble 20s 10.3s linear infinite;
+  animation: up-bubble 20s 10.3s linear infinite;
 }
 .bubbles div:nth-child(139) {
   height: 19px;
   width: 19px;
   -webkit-animation: up-bubble 20s 33.5s linear infinite;
-          animation: up-bubble 20s 33.5s linear infinite;
+  animation: up-bubble 20s 33.5s linear infinite;
 }
 .bubbles div:nth-child(140) {
   height: 18px;
   width: 18px;
   -webkit-animation: up-bubble 20s 4.8s linear infinite;
-          animation: up-bubble 20s 4.8s linear infinite;
+  animation: up-bubble 20s 4.8s linear infinite;
 }
 .bubbles div:nth-child(141) {
   height: 11px;
   width: 11px;
   -webkit-animation: up-bubble 20s 16.6s linear infinite;
-          animation: up-bubble 20s 16.6s linear infinite;
+  animation: up-bubble 20s 16.6s linear infinite;
 }
 .bubbles div:nth-child(142) {
   height: 23px;
   width: 23px;
   -webkit-animation: up-bubble 20s 10.2s linear infinite;
-          animation: up-bubble 20s 10.2s linear infinite;
+  animation: up-bubble 20s 10.2s linear infinite;
 }
 .bubbles div:nth-child(143) {
   height: 15px;
   width: 15px;
   -webkit-animation: up-bubble 20s 39.3s linear infinite;
-          animation: up-bubble 20s 39.3s linear infinite;
+  animation: up-bubble 20s 39.3s linear infinite;
 }
 .bubbles div:nth-child(144) {
   height: 16px;
   width: 16px;
   -webkit-animation: up-bubble 20s 24.1s linear infinite;
-          animation: up-bubble 20s 24.1s linear infinite;
+  animation: up-bubble 20s 24.1s linear infinite;
 }
 .bubbles div:nth-child(145) {
   height: 26px;
   width: 26px;
   -webkit-animation: up-bubble 20s 6.2s linear infinite;
-          animation: up-bubble 20s 6.2s linear infinite;
+  animation: up-bubble 20s 6.2s linear infinite;
 }
 .bubbles div:nth-child(146) {
   height: 26px;
   width: 26px;
   -webkit-animation: up-bubble 20s 26.9s linear infinite;
-          animation: up-bubble 20s 26.9s linear infinite;
+  animation: up-bubble 20s 26.9s linear infinite;
 }
 .bubbles div:nth-child(147) {
   height: 11px;
   width: 11px;
   -webkit-animation: up-bubble 20s 11.6s linear infinite;
-          animation: up-bubble 20s 11.6s linear infinite;
+  animation: up-bubble 20s 11.6s linear infinite;
 }
 .bubbles div:nth-child(148) {
   height: 16px;
   width: 16px;
   -webkit-animation: up-bubble 20s 15.5s linear infinite;
-          animation: up-bubble 20s 15.5s linear infinite;
+  animation: up-bubble 20s 15.5s linear infinite;
 }
 .bubbles div:nth-child(149) {
   height: 29px;
   width: 29px;
   -webkit-animation: up-bubble 20s 31.6s linear infinite;
-          animation: up-bubble 20s 31.6s linear infinite;
+  animation: up-bubble 20s 31.6s linear infinite;
 }
 .bubbles div:nth-child(150) {
   height: 12px;
   width: 12px;
   -webkit-animation: up-bubble 20s 30.9s linear infinite;
-          animation: up-bubble 20s 30.9s linear infinite;
+  animation: up-bubble 20s 30.9s linear infinite;
 }
 .bubbles div:nth-child(151) {
   height: 21px;
   width: 21px;
   -webkit-animation: up-bubble 20s 39.3s linear infinite;
-          animation: up-bubble 20s 39.3s linear infinite;
+  animation: up-bubble 20s 39.3s linear infinite;
 }
 .bubbles div:nth-child(152) {
   height: 14px;
   width: 14px;
   -webkit-animation: up-bubble 20s 7.6s linear infinite;
-          animation: up-bubble 20s 7.6s linear infinite;
+  animation: up-bubble 20s 7.6s linear infinite;
 }
 .bubbles div:nth-child(153) {
   height: 17px;
   width: 17px;
   -webkit-animation: up-bubble 20s 49.3s linear infinite;
-          animation: up-bubble 20s 49.3s linear infinite;
+  animation: up-bubble 20s 49.3s linear infinite;
 }
 .bubbles div:nth-child(154) {
   height: 22px;
   width: 22px;
   -webkit-animation: up-bubble 20s 9s linear infinite;
-          animation: up-bubble 20s 9s linear infinite;
+  animation: up-bubble 20s 9s linear infinite;
 }
 .bubbles div:nth-child(155) {
   height: 17px;
   width: 17px;
   -webkit-animation: up-bubble 20s 33.9s linear infinite;
-          animation: up-bubble 20s 33.9s linear infinite;
+  animation: up-bubble 20s 33.9s linear infinite;
 }
 .bubbles div:nth-child(156) {
   height: 20px;
   width: 20px;
   -webkit-animation: up-bubble 20s 30.2s linear infinite;
-          animation: up-bubble 20s 30.2s linear infinite;
+  animation: up-bubble 20s 30.2s linear infinite;
 }
 .bubbles div:nth-child(157) {
   height: 27px;
   width: 27px;
   -webkit-animation: up-bubble 20s 12.5s linear infinite;
-          animation: up-bubble 20s 12.5s linear infinite;
+  animation: up-bubble 20s 12.5s linear infinite;
 }
 .bubbles div:nth-child(158) {
   height: 6px;
   width: 6px;
   -webkit-animation: up-bubble 20s 21.8s linear infinite;
-          animation: up-bubble 20s 21.8s linear infinite;
+  animation: up-bubble 20s 21.8s linear infinite;
 }
 .bubbles div:nth-child(159) {
   height: 29px;
   width: 29px;
   -webkit-animation: up-bubble 20s 4.2s linear infinite;
-          animation: up-bubble 20s 4.2s linear infinite;
+  animation: up-bubble 20s 4.2s linear infinite;
 }
 .bubbles div:nth-child(160) {
   height: 23px;
   width: 23px;
   -webkit-animation: up-bubble 20s 46.1s linear infinite;
-          animation: up-bubble 20s 46.1s linear infinite;
+  animation: up-bubble 20s 46.1s linear infinite;
 }
 .bubbles div:nth-child(161) {
   height: 7px;
   width: 7px;
   -webkit-animation: up-bubble 20s 30.9s linear infinite;
-          animation: up-bubble 20s 30.9s linear infinite;
+  animation: up-bubble 20s 30.9s linear infinite;
 }
 .bubbles div:nth-child(162) {
   height: 16px;
   width: 16px;
   -webkit-animation: up-bubble 20s 25.6s linear infinite;
-          animation: up-bubble 20s 25.6s linear infinite;
+  animation: up-bubble 20s 25.6s linear infinite;
 }
 .bubbles div:nth-child(163) {
   height: 22px;
   width: 22px;
   -webkit-animation: up-bubble 20s 36.2s linear infinite;
-          animation: up-bubble 20s 36.2s linear infinite;
+  animation: up-bubble 20s 36.2s linear infinite;
 }
 
 @-webkit-keyframes up-bubble {
@@ -1098,18 +1306,26 @@ header h3 {
 }
 @-webkit-keyframes sun-light {
   from {
-    background-position: -10px 0, 20px 0;
+    background-position:
+      -10px 0,
+      20px 0;
   }
   to {
-    background-position: 10px 0, -20px 0;
+    background-position:
+      10px 0,
+      -20px 0;
   }
 }
 @keyframes sun-light {
   from {
-    background-position: -10px 0, 20px 0;
+    background-position:
+      -10px 0,
+      20px 0;
   }
   to {
-    background-position: 10px 0, -20px 0;
+    background-position:
+      10px 0,
+      -20px 0;
   }
 }
 .squirtle {
@@ -1129,7 +1345,7 @@ header h3 {
 .squirtle .head-container::after {
   height: 22px;
   width: 10px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 0 0 50% 20%/0 0 50% 20%;
   top: 52px;
@@ -1141,7 +1357,7 @@ header h3 {
 .squirtle .head-container::before {
   height: 40px;
   width: 40px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 8px;
   background: #96d4cf;
@@ -1156,13 +1372,16 @@ header h3 {
   right: 0;
   border-radius: 49% 50% 50% 48%/44% 50% 40% 30%;
   background-color: #96d4cf;
-  background-image: linear-gradient(-70deg, #50a3a7 23%, transparent 24%), radial-gradient(156px 138px at 50px 50px, transparent 48%, #50a3a7 50%), radial-gradient(35px 103px at 135px 65px, #50a3a7 60%, transparent 64%);
+  background-image:
+    linear-gradient(-70deg, #50a3a7 23%, transparent 24%),
+    radial-gradient(156px 138px at 50px 50px, transparent 48%, #50a3a7 50%),
+    radial-gradient(35px 103px at 135px 65px, #50a3a7 60%, transparent 64%);
   overflow: hidden;
 }
 .squirtle .head-container .head::after {
   height: 5px;
   width: 6px;
-  content: "";
+  content: '';
   position: absolute;
   top: 25px;
   left: 13px;
@@ -1172,7 +1391,7 @@ header h3 {
 .squirtle .head-container .head::before {
   height: 12px;
   width: 12px;
-  content: "";
+  content: '';
   position: absolute;
   top: 22px;
   left: 68px;
@@ -1188,7 +1407,9 @@ header h3 {
   top: 26px;
   left: -4px;
   background-color: #a13431;
-  background-image: radial-gradient(4px 15px at 14px 10px, white 48%, transparent 50%), radial-gradient(16px 37px at 11px 15px, #251c21 48%, transparent 50%);
+  background-image:
+    radial-gradient(4px 15px at 14px 10px, white 48%, transparent 50%),
+    radial-gradient(16px 37px at 11px 15px, #251c21 48%, transparent 50%);
 }
 .squirtle .head-container .head .eye.right {
   height: 49px;
@@ -1199,7 +1420,10 @@ header h3 {
   top: 28px;
   left: 68px;
   background-color: #251c21;
-  background-image: radial-gradient(12px 24px at 11px 10px, white 45%, transparent 50%), radial-gradient(18px 33px at 12px 20px, #251c21 45%, transparent 50%), radial-gradient(29px 46px at 15px 42px, #a13431 48%, transparent 50%);
+  background-image:
+    radial-gradient(12px 24px at 11px 10px, white 45%, transparent 50%),
+    radial-gradient(18px 33px at 12px 20px, #251c21 45%, transparent 50%),
+    radial-gradient(29px 46px at 15px 42px, #a13431 48%, transparent 50%);
   box-shadow: inset -6px -2px white;
 }
 .squirtle .head-container .head .eye {
@@ -1208,12 +1432,12 @@ header h3 {
 .squirtle .head-container .head .eye::after {
   height: 100%;
   width: 100%;
-  content: "";
+  content: '';
   position: absolute;
   transform: translatey(-100%);
   background-color: #96d4cf;
   -webkit-animation: blink 10s linear infinite;
-          animation: blink 10s linear infinite;
+  animation: blink 10s linear infinite;
 }
 .squirtle .head-container .head .nouse {
   height: 24px;
@@ -1227,7 +1451,7 @@ header h3 {
 .squirtle .head-container .head .nouse::after {
   height: 3px;
   width: 3px;
-  content: "";
+  content: '';
   position: absolute;
   top: 9px;
   left: 2px;
@@ -1237,7 +1461,7 @@ header h3 {
 .squirtle .head-container .head .nouse::before {
   height: 3px;
   width: 3px;
-  content: "";
+  content: '';
   position: absolute;
   top: 10px;
   right: 3px;
@@ -1256,18 +1480,20 @@ header h3 {
 .squirtle .head-container .head .mouth::after {
   height: 12px;
   width: 23px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 50%;
   background: #96d4cf;
   top: -2px;
   right: -15px;
-  box-shadow: 0 2px 0 -1px #111, 0 6px 0 -1px #96d4cf;
+  box-shadow:
+    0 2px 0 -1px #111,
+    0 6px 0 -1px #96d4cf;
 }
 .squirtle .head-container .head .mouth::before {
   height: 7px;
   width: 13px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 5px 13px 0 50%;
   top: -1px;
@@ -1289,7 +1515,9 @@ header h3 {
   left: 58px;
   border-radius: 50%;
   background-color: #f1e57f;
-  background-image: radial-gradient(167px 40px at 106px 28px, #c8ba61 48%, transparent 50%), radial-gradient(138px 204px at 48px 45px, transparent 48%, #c8ba61 50%);
+  background-image:
+    radial-gradient(167px 40px at 106px 28px, #c8ba61 48%, transparent 50%),
+    radial-gradient(138px 204px at 48px 45px, transparent 48%, #c8ba61 50%);
   filter: drop-shadow(0 0 1px #111) drop-shadow(0 0 1px #111);
   overflow: hidden;
 }
@@ -1313,7 +1541,7 @@ header h3 {
 .squirtle .body .chest .center::after {
   height: 229px;
   width: 106px;
-  content: "";
+  content: '';
   position: absolute;
   top: -68px;
   left: 32px;
@@ -1323,7 +1551,7 @@ header h3 {
 .squirtle .body .chest .center::before {
   height: 94px;
   width: 292px;
-  content: "";
+  content: '';
   position: absolute;
   top: -40px;
   left: -57px;
@@ -1341,7 +1569,7 @@ header h3 {
 .squirtle .body .chest .left::after {
   height: 1px;
   width: 106px;
-  content: "";
+  content: '';
   position: absolute;
   top: 5px;
   left: -50px;
@@ -1351,7 +1579,7 @@ header h3 {
 .squirtle .body .chest .left::before {
   height: 1px;
   width: 106px;
-  content: "";
+  content: '';
   position: absolute;
   top: 43px;
   left: -50px;
@@ -1369,7 +1597,7 @@ header h3 {
 .squirtle .body .chest .right::after {
   height: 1px;
   width: 206px;
-  content: "";
+  content: '';
   position: absolute;
   top: 62px;
   left: -100px;
@@ -1379,7 +1607,7 @@ header h3 {
 .squirtle .body .chest .right::before {
   height: 1px;
   width: 206px;
-  content: "";
+  content: '';
   position: absolute;
   top: 24px;
   left: -88px;
@@ -1397,7 +1625,7 @@ header h3 {
 .squirtle .body .chest .bottom::after {
   height: 1px;
   width: 206px;
-  content: "";
+  content: '';
   position: absolute;
   top: 56px;
   left: -1px;
@@ -1407,7 +1635,7 @@ header h3 {
 .squirtle .body .chest .bottom::before {
   height: 1px;
   width: 206px;
-  content: "";
+  content: '';
   position: absolute;
   top: 1px;
   left: -89px;
@@ -1430,14 +1658,17 @@ header h3 {
   right: 1px;
   border-radius: 50%;
   background-color: #be652b;
-  background-image: radial-gradient(78px 61px at 90px 151px, #9f4a25 48%, transparent 50%), radial-gradient(60px 114px at 50px 25px, #9f4a25 48%, transparent 50%), radial-gradient(87px 181px at 45px 94px, #9f4a25 48%, transparent 50%);
+  background-image:
+    radial-gradient(78px 61px at 90px 151px, #9f4a25 48%, transparent 50%),
+    radial-gradient(60px 114px at 50px 25px, #9f4a25 48%, transparent 50%),
+    radial-gradient(87px 181px at 45px 94px, #9f4a25 48%, transparent 50%);
   border: 1px solid #111;
   filter: drop-shadow(0 0 1px #111);
 }
 .squirtle .body .shell .inner::after {
   height: 114px;
   width: 135px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 50%;
   top: 24px;
@@ -1463,7 +1694,7 @@ header h3 {
 .squirtle .body .shell-border .top::before {
   height: 23px;
   width: 21px;
-  content: "";
+  content: '';
   position: absolute;
   background: #daefe8;
   border-radius: 50%;
@@ -1471,12 +1702,34 @@ header h3 {
 .squirtle .body .shell-border .top::after {
   height: 38px;
   width: 21px;
-  content: "";
+  content: '';
   position: absolute;
   background: #daefe8;
   bottom: 0;
-  -webkit-clip-path: polygon(0 0, 11% 21%, 4% 52%, 8% 76%, 21% 100%, 85% 100%, 65% 81%, 66% 66%, 76% 45%, 100% 0);
-          clip-path: polygon(0 0, 11% 21%, 4% 52%, 8% 76%, 21% 100%, 85% 100%, 65% 81%, 66% 66%, 76% 45%, 100% 0);
+  -webkit-clip-path: polygon(
+    0 0,
+    11% 21%,
+    4% 52%,
+    8% 76%,
+    21% 100%,
+    85% 100%,
+    65% 81%,
+    66% 66%,
+    76% 45%,
+    100% 0
+  );
+  clip-path: polygon(
+    0 0,
+    11% 21%,
+    4% 52%,
+    8% 76%,
+    21% 100%,
+    85% 100%,
+    65% 81%,
+    66% 66%,
+    76% 45%,
+    100% 0
+  );
 }
 .squirtle .body .shell-border .center {
   height: 65px;
@@ -1488,21 +1741,39 @@ header h3 {
 .squirtle .body .shell-border .center::before {
   height: 100%;
   width: 100%;
-  content: "";
+  content: '';
   position: absolute;
   background: #daefe8;
   border-radius: 50%;
   -webkit-clip-path: polygon(31% 0, 100% 0, 100% 100%, 30% 100%);
-          clip-path: polygon(31% 0, 100% 0, 100% 100%, 30% 100%);
+  clip-path: polygon(31% 0, 100% 0, 100% 100%, 30% 100%);
 }
 .squirtle .body .shell-border .center::after {
   height: 100%;
   width: 50%;
-  content: "";
+  content: '';
   position: absolute;
   background: #daefe8;
-  -webkit-clip-path: polygon(30% 0, 48% 20%, 57% 42%, 57% 60%, 45% 76%, 14% 100%, 100% 100%, 100% 0);
-          clip-path: polygon(30% 0, 48% 20%, 57% 42%, 57% 60%, 45% 76%, 14% 100%, 100% 100%, 100% 0);
+  -webkit-clip-path: polygon(
+    30% 0,
+    48% 20%,
+    57% 42%,
+    57% 60%,
+    45% 76%,
+    14% 100%,
+    100% 100%,
+    100% 0
+  );
+  clip-path: polygon(
+    30% 0,
+    48% 20%,
+    57% 42%,
+    57% 60%,
+    45% 76%,
+    14% 100%,
+    100% 100%,
+    100% 0
+  );
 }
 .squirtle .body .shell-border .bottom {
   height: 63px;
@@ -1514,24 +1785,70 @@ header h3 {
 .squirtle .body .shell-border .bottom::before {
   height: 95%;
   width: 23px;
-  content: "";
+  content: '';
   position: absolute;
   background: #daefe8;
   border-radius: 50%;
   bottom: 0;
   right: 0;
-  -webkit-clip-path: polygon(27% 20%, 42% 15%, 63% 25%, 78% 38%, 89% 50%, 95% 64%, 90% 79%, 100% 100%, 30% 100%);
-          clip-path: polygon(27% 20%, 42% 15%, 63% 25%, 78% 38%, 89% 50%, 95% 64%, 90% 79%, 100% 100%, 30% 100%);
+  -webkit-clip-path: polygon(
+    27% 20%,
+    42% 15%,
+    63% 25%,
+    78% 38%,
+    89% 50%,
+    95% 64%,
+    90% 79%,
+    100% 100%,
+    30% 100%
+  );
+  clip-path: polygon(
+    27% 20%,
+    42% 15%,
+    63% 25%,
+    78% 38%,
+    89% 50%,
+    95% 64%,
+    90% 79%,
+    100% 100%,
+    30% 100%
+  );
 }
 .squirtle .body .shell-border .bottom::after {
   height: 100%;
   width: 20px;
-  content: "";
+  content: '';
   position: absolute;
   background: #daefe8;
   border-radius: 4px 0 10px 20px;
-  -webkit-clip-path: polygon(0 0, 87% -3%, 62% 8%, 95% 43%, 92% 60%, 100% 100%, 0 100%, 21% 79%, 35% 64%, 40% 49%, 35% 34%, 15% 21%);
-          clip-path: polygon(0 0, 87% -3%, 62% 8%, 95% 43%, 92% 60%, 100% 100%, 0 100%, 21% 79%, 35% 64%, 40% 49%, 35% 34%, 15% 21%);
+  -webkit-clip-path: polygon(
+    0 0,
+    87% -3%,
+    62% 8%,
+    95% 43%,
+    92% 60%,
+    100% 100%,
+    0 100%,
+    21% 79%,
+    35% 64%,
+    40% 49%,
+    35% 34%,
+    15% 21%
+  );
+  clip-path: polygon(
+    0 0,
+    87% -3%,
+    62% 8%,
+    95% 43%,
+    92% 60%,
+    100% 100%,
+    0 100%,
+    21% 79%,
+    35% 64%,
+    40% 49%,
+    35% 34%,
+    15% 21%
+  );
 }
 .squirtle .body .arm.left {
   height: 63px;
@@ -1542,22 +1859,24 @@ header h3 {
   overflow: hidden;
   filter: drop-shadow(0 0 1px #111) drop-shadow(0 0 1px #111);
   -webkit-animation: move-arm 6s linear infinite;
-          animation: move-arm 6s linear infinite;
+  animation: move-arm 6s linear infinite;
   transform-origin: 100% 30%;
 }
 .squirtle .body .arm.left::before {
   height: 90px;
   width: 155px;
-  content: "";
+  content: '';
   position: absolute;
   left: 20px;
   border-radius: 50%;
-  background: linear-gradient(transparent 50%, #50a3a7 0), radial-gradient(at 45% 50%, #50a3a7 50%, #96d4cf 51%);
+  background:
+    linear-gradient(transparent 50%, #50a3a7 0),
+    radial-gradient(at 45% 50%, #50a3a7 50%, #96d4cf 51%);
 }
 .squirtle .body .arm.left::after {
   height: 14px;
   width: 12px;
-  content: "";
+  content: '';
   position: absolute;
   position: absolute;
   top: 35px;
@@ -1574,8 +1893,16 @@ header h3 {
   left: 0;
   border-radius: 100% 0% 0% 100%/20% 0% 0% 24%;
   background: radial-gradient(42px 22px at 15px 3px, #96d4cf 48%, #50a3a7 50%);
-  -webkit-clip-path: polygon(0 5%, 0% 0%, 100% 0, 100% 100%, 0 100%, 0% 80%, 23% 46%);
-          clip-path: polygon(0 5%, 0% 0%, 100% 0, 100% 100%, 0 100%, 0% 80%, 23% 46%);
+  -webkit-clip-path: polygon(
+    0 5%,
+    0% 0%,
+    100% 0,
+    100% 100%,
+    0 100%,
+    0% 80%,
+    23% 46%
+  );
+  clip-path: polygon(0 5%, 0% 0%, 100% 0, 100% 100%, 0 100%, 0% 80%, 23% 46%);
 }
 .squirtle .body .arm.right {
   height: 81px;
@@ -1585,31 +1912,34 @@ header h3 {
   left: 122px;
   filter: drop-shadow(0 0 1px #111) drop-shadow(0 0 1px #111);
   -webkit-animation: move-arm 6s linear infinite;
-          animation: move-arm 6s linear infinite;
+  animation: move-arm 6s linear infinite;
   transform-origin: 80% 40%;
 }
 .squirtle .body .arm.right::after {
   height: 14px;
   width: 20px;
-  content: "";
+  content: '';
   position: absolute;
   background: radial-gradient(83px 39px at -21px -5px, #96d4cf 48%, #50a3a7 50%);
   bottom: 7px;
   border-radius: 0 0 0 3px;
   -webkit-clip-path: polygon(0 11px, 50% 0, 100% 0, 100% 100%, 0 100%);
-          clip-path: polygon(0 11px, 50% 0, 100% 0, 100% 100%, 0 100%);
+  clip-path: polygon(0 11px, 50% 0, 100% 0, 100% 100%, 0 100%);
 }
 .squirtle .body .arm.right::before {
   height: 85px;
   width: 61px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 45% 55% 50% 50%/44% 50% 50% 56%;
   right: 5px;
   top: -2px;
   background-color: #96d4cf;
   transform: rotate(32deg);
-  background-image: radial-gradient(80px at -7px 47px, transparent 48%, #50a3a7 50%), radial-gradient(36px at 38px 69px, #50a3a7 48%, transparent 50%), radial-gradient(37px 67px at 18px 55px, transparent 48%, #50a3a7 50%);
+  background-image:
+    radial-gradient(80px at -7px 47px, transparent 48%, #50a3a7 50%),
+    radial-gradient(36px at 38px 69px, #50a3a7 48%, transparent 50%),
+    radial-gradient(37px 67px at 18px 55px, transparent 48%, #50a3a7 50%);
 }
 .squirtle .body .arm.right .hand {
   height: 29px;
@@ -1621,7 +1951,7 @@ header h3 {
 .squirtle .body .arm.right .hand::after {
   height: 14px;
   width: 14px;
-  content: "";
+  content: '';
   position: absolute;
   border: 1px solid;
   border-radius: 0 4px 0 0;
@@ -1633,7 +1963,7 @@ header h3 {
 .squirtle .body .arm.right .hand::before {
   height: 14px;
   width: 14px;
-  content: "";
+  content: '';
   position: absolute;
   border: 1px solid;
   border-radius: 0 4px 0 0;
@@ -1657,7 +1987,7 @@ header h3 {
 .squirtle .body .leg.left .top::after {
   height: 64px;
   width: 71px;
-  content: "";
+  content: '';
   position: absolute;
   top: 51px;
   left: 48px;
@@ -1667,10 +1997,15 @@ header h3 {
 .squirtle .body .leg.left .top::before {
   height: 116px;
   width: 88px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 50%;
-  background-image: radial-gradient(66px 133px at -4px -6px, #96d4cf 48%, #50a3a7 50% 90%, transparent 91%);
+  background-image: radial-gradient(
+    66px 133px at -4px -6px,
+    #96d4cf 48%,
+    #50a3a7 50% 90%,
+    transparent 91%
+  );
 }
 .squirtle .body .leg.left .foot {
   height: 27px;
@@ -1682,18 +2017,40 @@ header h3 {
 .squirtle .body .leg.left .foot::before {
   height: 31px;
   width: 66px;
-  content: "";
+  content: '';
   position: absolute;
   top: -3px;
   border-radius: 50%;
   background: #50a3a7;
-  -webkit-clip-path: polygon(0 16px, 1px 3px, 60px 3px, 62px 18px, 21px 30px, 21px 28px, 22px 22px, 8px 24px, 6px 23px, 10px 16px);
-          clip-path: polygon(0 16px, 1px 3px, 60px 3px, 62px 18px, 21px 30px, 21px 28px, 22px 22px, 8px 24px, 6px 23px, 10px 16px);
+  -webkit-clip-path: polygon(
+    0 16px,
+    1px 3px,
+    60px 3px,
+    62px 18px,
+    21px 30px,
+    21px 28px,
+    22px 22px,
+    8px 24px,
+    6px 23px,
+    10px 16px
+  );
+  clip-path: polygon(
+    0 16px,
+    1px 3px,
+    60px 3px,
+    62px 18px,
+    21px 30px,
+    21px 28px,
+    22px 22px,
+    8px 24px,
+    6px 23px,
+    10px 16px
+  );
 }
 .squirtle .body .leg.left .foot::after {
   height: 48px;
   width: 31px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 50%;
   right: -26px;
@@ -1706,7 +2063,7 @@ header h3 {
 .squirtle .body .leg.left .foot .fingers::before {
   height: 5px;
   width: 1px;
-  content: "";
+  content: '';
   position: absolute;
   border-left: 1px solid #111;
   left: 9px;
@@ -1717,7 +2074,7 @@ header h3 {
 .squirtle .body .leg.left .foot .fingers::after {
   height: 5px;
   width: 6px;
-  content: "";
+  content: '';
   position: absolute;
   border-left: 1px solid #111;
   left: 21px;
@@ -1737,7 +2094,9 @@ header h3 {
   width: 69px;
   position: absolute;
   border-radius: 55% 45% 0% 0%/100% 80% 0% 0%;
-  background-image: radial-gradient(53px 45px at 25px 35px, #96d4cf 48%, transparent 50%), radial-gradient(42px 57px at 36px 33px, #96d4cf 48%, #50a3a7 50%);
+  background-image:
+    radial-gradient(53px 45px at 25px 35px, #96d4cf 48%, transparent 50%),
+    radial-gradient(42px 57px at 36px 33px, #96d4cf 48%, #50a3a7 50%);
 }
 .squirtle .body .leg.right .center {
   height: 31px;
@@ -1749,17 +2108,19 @@ header h3 {
 .squirtle .body .leg.right .center::before {
   height: 69px;
   width: 53px;
-  content: "";
+  content: '';
   position: absolute;
   top: -4px;
   left: -41px;
   border-radius: 50%;
-  box-shadow: 4px 0 0 #50a3a7, 5px -20px 0 #96d4cf;
+  box-shadow:
+    4px 0 0 #50a3a7,
+    5px -20px 0 #96d4cf;
 }
 .squirtle .body .leg.right .center::after {
   height: 92px;
   width: 54px;
-  content: "";
+  content: '';
   position: absolute;
   right: 0;
   top: -42px;
@@ -1777,7 +2138,7 @@ header h3 {
 .squirtle .body .leg.right .foot::before {
   height: 54px;
   width: 20px;
-  content: "";
+  content: '';
   position: absolute;
   top: -12px;
   left: -18px;
@@ -1787,7 +2148,7 @@ header h3 {
 .squirtle .body .leg.right .foot::after {
   height: 29px;
   width: 21px;
-  content: "";
+  content: '';
   position: absolute;
   top: -9px;
   right: -11px;
@@ -1801,7 +2162,9 @@ header h3 {
   bottom: -10px;
   left: 1px;
   border-radius: 50%;
-  box-shadow: 2px -12px #50a3a7, 6px -20px #50a3a7;
+  box-shadow:
+    2px -12px #50a3a7,
+    6px -20px #50a3a7;
 }
 .squirtle .body .leg.right .foot .finger:nth-child(2) {
   height: 19px;
@@ -1810,7 +2173,10 @@ header h3 {
   bottom: -11px;
   right: 1px;
   border-radius: 50%;
-  box-shadow: -11px -22px #50a3a7, -2px -9px 0 -3px #50a3a7, -11px -14px #50a3a7;
+  box-shadow:
+    -11px -22px #50a3a7,
+    -2px -9px 0 -3px #50a3a7,
+    -11px -14px #50a3a7;
 }
 .squirtle .body .tail {
   height: 89px;
@@ -1821,7 +2187,7 @@ header h3 {
   filter: drop-shadow(0 0 1px #111) drop-shadow(0 0 1px #111);
   overflow: hidden;
   -webkit-animation: move-tail 3s alternate linear infinite;
-          animation: move-tail 3s alternate linear infinite;
+  animation: move-tail 3s alternate linear infinite;
   transform-origin: 5% 40%;
 }
 .squirtle .body .tail .center {
@@ -1832,7 +2198,7 @@ header h3 {
 .squirtle .body .tail .center::before {
   height: 43px;
   width: 117px;
-  content: "";
+  content: '';
   position: absolute;
   top: 80px;
   right: 48px;
@@ -1842,28 +2208,32 @@ header h3 {
 .squirtle .body .tail .center::after {
   height: 56px;
   width: 88px;
-  content: "";
+  content: '';
   position: absolute;
   top: -7px;
   right: 80px;
   border-radius: 50%;
-  box-shadow: -4px 25px #96d4cf, 13px 26px #96d4cf;
+  box-shadow:
+    -4px 25px #96d4cf,
+    13px 26px #96d4cf;
 }
 .squirtle .body .tail::before {
   height: 79px;
   width: 74px;
-  content: "";
+  content: '';
   position: absolute;
   top: 10px;
   left: 53px;
   border-radius: 50%;
-  background-image: radial-gradient(71px 54px at -5px 20px, #96d4cf 48%, transparent 50%), radial-gradient(71px 54px at -5px 35px, #96d4cf 48%, #50a3a7 50%);
+  background-image:
+    radial-gradient(71px 54px at -5px 20px, #96d4cf 48%, transparent 50%),
+    radial-gradient(71px 54px at -5px 35px, #96d4cf 48%, #50a3a7 50%);
   box-shadow: 3px -3px #96d4cf;
 }
 .squirtle .body .tail::after {
   height: 14px;
   width: 48px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 50%;
   top: 55px;
@@ -1877,13 +2247,15 @@ header h3 {
   top: 1px;
   right: 0;
   border-radius: 50%;
-  background-image: radial-gradient(71px 54px at -10px 40px, #96d4cf 48%, transparent 50%), radial-gradient(91px 94px at 40px 10px, #96d4cf 48%, #50a3a7 50%);
+  background-image:
+    radial-gradient(71px 54px at -10px 40px, #96d4cf 48%, transparent 50%),
+    radial-gradient(91px 94px at 40px 10px, #96d4cf 48%, #50a3a7 50%);
   overflow: hidden;
 }
 .squirtle .body .tail .end::before {
   height: 43px;
   width: 36px;
-  content: "";
+  content: '';
   position: absolute;
   border-radius: 50% 50% 0 50%;
   border: 1px solid;
@@ -1894,7 +2266,7 @@ header h3 {
 .squirtle::before {
   height: 40%;
   width: 120%;
-  content: "";
+  content: '';
   position: absolute;
   position: absolute;
   bottom: -12%;
@@ -1904,7 +2276,10 @@ header h3 {
 }
 
 @-webkit-keyframes blink {
-  0%, 30%, 34%, 100% {
+  0%,
+  30%,
+  34%,
+  100% {
     transform: translatey(-100%);
   }
   32% {
@@ -1913,7 +2288,10 @@ header h3 {
 }
 
 @keyframes blink {
-  0%, 30%, 34%, 100% {
+  0%,
+  30%,
+  34%,
+  100% {
     transform: translatey(-100%);
   }
   32% {
@@ -1937,18 +2315,30 @@ header h3 {
   }
 }
 @-webkit-keyframes move-arm {
-  0%, 20%, 40%, 40%, 60%, 100% {
+  0%,
+  20%,
+  40%,
+  40%,
+  60%,
+  100% {
     transform: rotate(0);
   }
-  30%, 50% {
+  30%,
+  50% {
     transform: rotate(-5deg);
   }
 }
 @keyframes move-arm {
-  0%, 20%, 40%, 40%, 60%, 100% {
+  0%,
+  20%,
+  40%,
+  40%,
+  60%,
+  100% {
     transform: rotate(0);
   }
-  30%, 50% {
+  30%,
+  50% {
     transform: rotate(-5deg);
   }
 }
